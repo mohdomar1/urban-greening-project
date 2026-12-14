@@ -1,0 +1,22 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Python testing cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log

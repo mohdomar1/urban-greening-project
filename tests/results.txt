@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: seed and dashboard
+ok 1 - seed and dashboard
+  ---
+  duration_ms: 4.47671
+  type: 'test'
+  ...
+# Subtest: tree create/edit/delete and persistence
+ok 2 - tree create/edit/delete and persistence
+  ---
+  duration_ms: 5.523905
+  type: 'test'
+  ...
+# Subtest: validation rejects invalid records without persisting
+ok 3 - validation rejects invalid records without persisting
+  ---
+  duration_ms: 1.760467
+  type: 'test'
+  ...
+# Subtest: adopt, reject duplicates/dead trees, cancel and cascade
+ok 4 - adopt, reject duplicates/dead trees, cancel and cascade
+  ---
+  duration_ms: 1.843914
+  type: 'test'
+  ...
+# Subtest: green space creation and coordinate validation
+ok 5 - green space creation and coordinate validation
+  ---
+  duration_ms: 1.765486
+  type: 'test'
+  ...
+# Subtest: issue create and status update
+ok 6 - issue create and status update
+  ---
+  duration_ms: 5.224724
+  type: 'test'
+  ...
+# Subtest: reset restores original data
+ok 7 - reset restores original data
+  ---
+  duration_ms: 1.989735
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 128.930087
